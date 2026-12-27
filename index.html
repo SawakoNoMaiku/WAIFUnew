@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="it"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#10091e"><title>WAIFU QUEST — Prologo Deluxe</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css"></head>
+<body><div id="app">
+<header><div class="logo">WAIFU <b>QUEST</b></div><div class="chapter">FROM HELL TO HEAVEN <span>· PROLOGO</span></div><button id="sound" class="mini">♫</button></header>
+<main id="stage">
+<section id="title" class="scene active"><img class="backdrop" src="title-art.jpg"><div class="title-buttons"><button data-go="creator" class="primary">NUOVA PARTITA</button><button id="continue">CONTINUA</button><button data-go="how">COME SI GIOCA</button></div><div class="spark s1">✦</div><div class="spark s2">✧</div></section>
+<section id="creator" class="scene"><img class="backdrop" src="creator-art.jpg"><div class="creator-ui glass"><h2>CREA IL TUO EROE</h2><div class="preview"><img id="heroPreview" src="hero-portrait.jpg"><div><strong id="heroNameLabel">AKIRA</strong><small>Il tuo viaggio comincia qui</small></div></div><div class="fields">
+<label>Nome <input id="heroName" maxlength="14" value="Akira"></label>
+<label>Genere <select id="gender"><option>Maschile</option><option>Femminile</option></select></label>
+<label>Colore pelle <select id="skin"><option>Porcellana</option><option>Chiara</option><option>Ambrata</option><option>Scura</option></select></label>
+<label>Capelli <select id="hair"><option>Nero</option><option>Castano</option><option>Biondo</option><option>Argento</option><option>Blu</option></select></label>
+<label>Occhi <select id="eyes"><option>Viola</option><option>Azzurri</option><option>Grigi</option><option>Rossi</option></select></label>
+<label>Abito <select id="outfit"><option>Viaggiatore</option><option>Accademia</option><option>Gotico</option><option>Avventuriero</option><option>Elegante</option></select></label></div><button id="begin" class="primary wide">CONFERMA E INIZIA</button></div></section>
+<section id="how" class="scene"><div class="howbox glass"><h2>COME SI GIOCA</h2><p>Esplora la piazza, parla con le tre viaggiatrici e scegli la tua compagna. Quando il patto infernale verrà infranto, Satana ti sfiderà.</p><p><b>PC:</b> WASD o frecce · Invio per interagire.</p><p><b>iPhone:</b> usa il pad e il pulsante AZIONE.</p><button data-go="title" class="primary">INDIETRO</button></div></section>
+<section id="town" class="scene"><img class="backdrop" src="town-art.jpg"><div class="townhud"><span>PIAZZA DELLE CENERI</span><span id="objective">OBIETTIVO · Incontra le tre viaggiatrici</span></div><div id="townHero" class="town-hero"><img src="hero-portrait.jpg"></div><div class="town-npc n1" data-npc="0"></div><div class="town-npc n2" data-npc="1"></div><div class="town-npc n3" data-npc="2"></div><div class="dialog glass hidden" id="dialog"><div id="dialogText"></div><button id="dialogNext" class="primary">CONTINUA</button></div></section>
+<section id="starter" class="scene"><img class="backdrop" src="starter-art.jpg"><div class="starter-ui glass"><h2>SCEGLI LA TUA COMPAGNA</h2><p>Ognuna porta con sé un potere e una storia diversi.</p><div class="cards">
+<button class="waifu-card selected" data-starter="0"><img src="marin-portrait.jpg"><b>MARIN</b><small>La scintilla gyaru</small></button>
+<button class="waifu-card" data-starter="1"><img src="rem-portrait.jpg"><b>REM</b><small>La guardiana gentile</small></button>
+<button class="waifu-card" data-starter="2"><img src="alya-portrait.jpg"><b>ALYA</b><small>La lama di ghiaccio</small></button></div><div id="waifuBio">Marin non arretra davanti a nessuno. Il suo coraggio accende anche l'Inferno.</div><button id="choose" class="primary wide">STRINGI IL PATTO</button></div></section>
+<section id="battle" class="scene"><img class="backdrop" src="battle-art.jpg"><div class="battle-top"><span>SANTUARIO DEL PATTO</span><div class="boss-hp"><b>SATANA</b><div><i id="bossBar"></i></div></div></div><div class="battle-party"><div><img id="battleHero" src="hero-portrait.jpg"><span id="battleHeroName">AKIRA</span><small id="heroHp">HP 100/100</small></div><div><img id="battleWaifu" src="marin-portrait.jpg"><span id="battleWaifuName">MARIN</span><small id="waifuHp">HP 80/80</small></div></div><div class="battle-ui glass"><div id="battleLog">Satana: «Hai infranto il sigillo portando via la mia chiave vivente!»</div><div class="moves"><button data-move="attack" class="primary">ATTACCO</button><button data-move="skill">TECNICA</button><button data-move="defend">DIFESA</button><button data-move="bond">LEGAME</button></div></div><div id="flash"></div></section>
+<section id="ending" class="scene"><img class="backdrop" src="battle-art.jpg"><div class="ending glass"><h1>IL PATTO È SPEZZATO</h1><p>La piazza torna a respirare. Ma oltre il portale, qualcosa ha già notato il tuo nome.</p><button data-go="title" class="primary">TORNA AL TITOLO</button></div></section>
+<div id="menuPanel" class="menu-panel hidden glass"><button id="closeMenu" class="close">×</button><h2>MENU</h2><button data-menu="status">STATO</button><button data-menu="party">SQUADRA</button><button data-menu="save">SALVA</button><button data-menu="title">TITOLO</button><p id="menuInfo"></p></div>
+</main>
+<footer id="controls"><div class="pad"><button data-dir="up">▲</button><button data-dir="left">◀</button><button data-dir="down">▼</button><button data-dir="right">▶</button></div><div class="touch-actions"><button id="action" class="primary">AZIONE</button><button id="openMenu">MENU</button></div></footer>
+</div><script src="game.js"></script></body></html>

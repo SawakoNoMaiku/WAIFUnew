@@ -1,0 +1,9 @@
+{
+  "name": "WAIFU QUEST Prologo Deluxe",
+  "short_name": "WAIFU QUEST",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#10091e",
+  "theme_color": "#10091e",
+  "orientation": "any"
+}
